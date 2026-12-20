@@ -1,6 +1,6 @@
 # 🥷 Shadow Ninja
 
-**Shadow Ninja** est un jeu de plateforme 2D développé en langage C avec la bibliothèque graphique **GfxLib**, dans le cadre d'un projet d'algorithmique réalisé en 2024.
+**Shadow Ninja** est un jeu de plateforme 2D développé en langage C avec la bibliothèque graphique **GfxLib**, dans le cadre d'un projet d'algorithmique réalisé en 2026.
 
 Incarnez un chat ninja, explorez trois niveaux différents, affrontez des ennemis, récupérez des objets et tentez de survivre à des combats de plus en plus difficiles !
 
@@ -81,7 +81,7 @@ Incarnez un chat ninja, explorez trois niveaux différents, affrontez des ennemi
 ### 1. Cloner le dépôt
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/mahdi-morsli/Shadow-Ninja>
 cd Shadow-Ninja
 ```
 
@@ -102,10 +102,8 @@ Cette commande permet de compiler automatiquement le projet à partir du `Makefi
 Une fois la compilation terminée, exécutez le fichier généré :
 
 ```bash
-./<nom-de-lexecutable>
+./<ninja_warrior>
 ```
-
-Le nom de l'exécutable dépend de la configuration du `Makefile`.
 
 ## 🛠️ Technologies utilisées
 
@@ -113,8 +111,3 @@ Le nom de l'exécutable dépend de la configuration du `Makefile`.
 - **GfxLib :** Affichage graphique et gestion de la fenêtre du jeu.
 - **Make :** Automatisation de la compilation.
 - **Linux :** Environnement de développement et d'exécution.
-
-
-## 📌 Informations sur le projet
-
-**Shadow Ninja** est un projet algorithmique réalisé en 2024, utilisant le langage C et la bibliothèque graphique GfxLib.
